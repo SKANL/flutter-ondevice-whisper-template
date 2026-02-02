@@ -21,7 +21,7 @@ dependencies:
   sherpa_onnx: ^1.12.23
 
   # Audio Recording
-  record: ^6.1.2
+  record: ^6.2.0
 
   # HTTP Client (obligatorio según DEVELOPMENT_RULES)
   dio: ^5.9.0
