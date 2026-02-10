@@ -18,7 +18,7 @@ dependencies:
   intl: ^0.20.2
 
   # Speech Recognition - Whisper on-device
-  sherpa_onnx: ^1.12.23
+  sherpa_onnx: ^1.12.24
 
   # Audio Recording
   record: ^6.1.2
