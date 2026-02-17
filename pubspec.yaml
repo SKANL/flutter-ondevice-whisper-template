@@ -27,7 +27,7 @@ dependencies:
   dio: ^5.9.0
 
   # Archive extraction (tar.bz2)
-  archive: ^4.0.7
+  archive: ^4.0.8
 
   # Storage paths (flutter.dev official)
   path_provider: ^2.1.5
